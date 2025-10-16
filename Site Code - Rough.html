@@ -1,0 +1,305 @@
+<!doctype html><html><head><style type="text/css">:root{
+  --bg:#0f1115;
+  --card:#0f1720;
+  --muted:#9aa4b2;
+  --accent:#7b61ff;
+  --white:#f7f7fb;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:var(--white);background:linear-gradient(180deg,#071018 0%, #0f1115 100%);-webkit-font-smoothing:antialiased;line-height:1.4}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.site-header{backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,0.03);position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(10,12,16,0.6), rgba(10,12,16,0.4))}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand .logo{font-weight:800;letter-spacing:1px;font-size:20px}
+.brand .logo span{color:var(--accent)}
+.brand .tag{font-size:12px;color:var(--muted)}
+.nav a{color:var(--muted);margin-right:14px;text-decoration:none}
+.nav .btn{margin-left:8px}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:8px;color:var(--white);cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--accent),#55d0ff);border:none;color:#071018;font-weight:700}
+.hero{padding:48px 0;display:flex;align-items:center}
+.hero-inner{display:flex;gap:32px;align-items:center}
+.hero-left{flex:1}
+.hero h1{font-size:34px;margin:0 0 10px}
+.hero p{color:var(--muted);max-width:640px}
+.hero-cta{margin-top:18px}
+.hero-features{list-style:none;padding:0;margin:18px 0 0;color:var(--muted)}
+.hero-right{width:380px}
+.pc-mock{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:18px;border-radius:12px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+.pc-glow{position:absolute;inset:0;background:radial-gradient(circle at 20% 20%, rgba(123,97,255,0.14), transparent 20%), radial-gradient(circle at 80% 80%, rgba(85,208,255,0.08), transparent 20%)}
+.pc-panel{height:220px;border:1px dashed rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:8px}
+.pc-label{color:var(--muted);font-size:13px}
+.section{padding:36px 0}
+h2{margin:0 0 18px}
+.cards{display:flex;gap:18px}
+.card{background:rgba(255,255,255,0.02);padding:18px;border-radius:10px;flex:1;border:1px solid rgba(255,255,255,0.03)}
+.pricing-cards{display:flex;gap:18px;align-items:flex-start}
+.price-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;flex:1;border:1px solid rgba(255,255,255,0.03)}
+.price-tag{font-size:28px;font-weight:800;color:var(--accent)}
+.price-card.alt{background:rgba(255,255,255,0.01);}
+.test-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.test{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:10px;color:var(--muted)}
+.contact-form{display:grid;gap:8px;max-width:700px}
+input, textarea{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);padding:12px;border-radius:8px;color:var(--white)}
+textarea{min-height:120px;resize:vertical}
+.form-row{display:flex;gap:8px;margin-top:8px}
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;text-align:center;color:var(--muted)}
+@media (max-width:900px){
+  .hero-inner{flex-direction:column}
+  .cards{flex-direction:column}
+  .test-grid{grid-template-columns:1fr}
+  .nav{display:none}
+}
+</style></head><body><!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>LamTech  Built Different. Burn Bright.</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<div class="logo">LAM<span>TECH</span></div>
+				<div class="tag">Built Different. Burn Bright.</div>
+			</div>
+			<nav class="nav">
+				<a href="#services">Services</a>
+				<a href="#pricing">LamPlus</a>
+				<a href="#testimonials">Social Proof</a>
+				<a href="#contact">Contact</a>
+				<button id="cta" class="btn">Get Started</button>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" id="home">
+			<div class="container hero-inner">
+				<div class="hero-left">
+					<h1>Custom PCs & Prebuilt Rigs for Gifts, Gamers, and Hustlers</h1>
+					<p>LamTech builds flashy, reliable gaming PCs with clean aesthetics and real-world performance.
+						Gift-ready rigs, performance builds, and subscription perks.</p>
+					<div class="hero-cta">
+						<button id="orderBtn" class="btn btn-primary">Order a Build</button>
+						<a href="#pricing" class="btn btn-ghost">See LamPlus</a>
+					</div>
+					<ul class="hero-features">
+						<li>Budget gift rigs  $500 RGB builds</li>
+						<li>Performance rigs & custom orders</li>
+						<li>Local pickup & shipping + warranty options</li>
+					</ul>
+				</div>
+				<div class="hero-right">
+					<div class="pc-mock">
+						<div class="pc-glow"></div>
+						<div class="pc-panel">
+							<p class="pc-label">1080 Ti // 3070 // LamCore</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="container section services" id="services">
+			<h2>What We Do</h2>
+			<div class="cards">
+				<div class="card">
+					<h3>Flashy Gift Builds</h3>
+					<p>$500 rigs optimized for perception + playability. RGB, tempered glass, and reliable used GPUs.
+					</p>
+				</div>
+				<div class="card">
+					<h3>Performance Builds</h3>
+					<p>Balanced parts for real performance  benchmarks, cooling, and long-term upgrade paths.</p>
+				</div>
+				<div class="card">
+					<h3>Custom Orders</h3>
+					<p>Tailored builds for streamers, creators, or anyone who wants a hand-built rig without the hassle.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="container section pricing" id="pricing">
+			<h2>LamPlus  Membership</h2>
+			<p class="lead">Priority building, free consults, free shipping on partner orders, and 10% off services.</p>
+			<div class="pricing-cards">
+				<div class="price-card">
+					<div class="price-tag">$20<span>/mo</span></div>
+					<h3>LamPlus</h3>
+					<ul>
+						<li>Priority Build Queue</li>
+						<li>Unlimited Build Consults</li>
+						<li>Free Shipping (partnered regions)</li>
+						<li>10% Lifetime Discount</li>
+					</ul>
+					<button class="btn btn-primary" onclick="subscribe()">Subscribe</button>
+					<div id="paypal-lamplus"></div>
+				</div>
+
+				<div class="price-card alt">
+					<div class="price-tag">One-off</div>
+					<h3>Build Plan</h3>
+					<ul>
+						<li>Basic Build Plan: $10</li>
+						<li>Pro Plan: $20</li>
+						<li>Ultimate Plan: $40</li>
+					</ul>
+					<button class="btn" onclick="orderPlan()">Buy a Plan</button>
+					<div id="paypal-plan"></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="container section testimonials" id="testimonials">
+			<h2>What People Say</h2>
+			<div class="test-grid">
+				<blockquote class="test">"LamTech turned my kid's bday into a moment. Clean build and zero drama."  Amy
+					K.</blockquote>
+				<blockquote class="test">"Fast, cheap consults and the rigs look sick. Highly recommend."  Marco J.
+				</blockquote>
+				<blockquote class="test">"Pro-level advice from a guy who actually builds. 10/10."  Rival Player
+				</blockquote>
+			</div>
+		</section>
+
+		<section class="container section contact" id="contact">
+			<h2>Contact & Orders</h2>
+			<p>Local pickup within area, shipping available. Fill the form and well get back fast.</p>
+			<form id="contactForm" class="contact-form" onsubmit="return submitForm(event)">
+				<input type="text" id="name" placeholder="Your name" required>
+				<input type="email" id="email" placeholder="Email" required>
+				<textarea id="message" placeholder="Tell us your budget, needs, or ask a question" required></textarea>
+				<div class="form-row">
+					<button type="submit" class="btn btn-primary">Send</button>
+					<button type="button" class="btn" onclick="startChat()">Live Chat</button>
+				</div>
+			</form>
+			<div class="contact-info">
+				<p><strong>Email:</strong> contact.lamtech@gmail.com</p>
+				<p><strong>Phone:</strong> (740) 497-5976</p>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>� LamTech 2025  Built Different. Burn Bright.</p>
+		</div>
+	</footer>
+
+	<!--  PayPal SDK with your Client ID -->
+	<script
+		src="https://www.paypal.com/sdk/js?client-id=AQO1AAQyOFiBTzZZWFXYutI9FeDYSqsUdHHu25OpsFf4n3jXq_K7Fjsvl2xt9Z_Ln9gqYNUiEDmsRTvE&currency=USD">
+	</script>
+
+	<!--  Your main site script -->
+	<script src="app.js"></script>
+
+	<!--  Added as requested -->
+	<script src="script.js"></script>
+</body>
+
+</html><script type="text/javascript">// --- EmailJS Contact Form ---
+document.getElementById("contact-form")?.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  emailjs
+    .sendForm("service_kpcap13", "template_xaa4vd6", this, "f6NOH-ZNgxkUUHzVX")
+    .then(() => {
+      alert("Message sent! Well get back to you soon ='");
+    })
+    .catch((err) => {
+      console.error("EmailJS Error:", err);
+      alert("Something went wrong. Please try again.");
+    });
+});
+
+// --- Chat Demo ---
+function startChat() {
+  alert("Live chat demo: Text us on TikTok/DMs. (Demo site)");
+}
+
+// --- Subscribe Flow ---
+function subscribe() {
+  alert("Click the PayPal button below to subscribe to LamPlus.");
+}
+
+// --- Order Plan Flow ---
+function orderPlan() {
+  alert("Click the PayPal button below to purchase your Build Plan.");
+}
+
+// --- CTA Button ---
+document.getElementById("cta").addEventListener("click", () => {
+  document.getElementById("orderBtn").click();
+});
+
+// --- Order Button ---
+document.getElementById("orderBtn").addEventListener("click", () => {
+  window.location.href = "#contact";
+});
+
+// --- PayPal: LamPlus $20/month ---
+paypal.Buttons({
+  style: {
+    color: "blue",
+    shape: "pill",
+    label: "pay",
+    height: 40,
+  },
+  createOrder: function (data, actions) {
+    return actions.order.create({
+      purchase_units: [
+        {
+          description: "LamPlus Monthly Subscription",
+          amount: { value: "20.00" },
+        },
+      ],
+    });
+  },
+  onApprove: function (data, actions) {
+    return actions.order.capture().then(function (details) {
+      alert(
+        "Thanks " +
+        details.payer.name.given_name +
+        "! Your LamPlus payment was successful."
+      );
+    });
+  },
+}).render("#paypal-lamplus");
+
+// --- PayPal: Build Plan $10 one-time ---
+paypal.Buttons({
+  style: {
+    color: "gold",
+    shape: "pill",
+    label: "checkout",
+    height: 40,
+  },
+  createOrder: function (data, actions) {
+    return actions.order.create({
+      purchase_units: [
+        {
+          description: "LamTech Build Plan",
+          amount: { value: "10.00" },
+        },
+      ],
+    });
+  },
+  onApprove: function (data, actions) {
+    return actions.order.capture().then(function (details) {
+      alert(
+        "Thanks " +
+        details.payer.name.given_name +
+        "! Your Build Plan payment was successful."
+      );
+    });
+  },
+}).render("#paypal-plan");
+</script></body><html>
